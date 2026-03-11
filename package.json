@@ -23,7 +23,7 @@
     "node": "^21.7.0",
     "pg": "^8.11.3",
     "postgres": "^3.4.4",
-    "sequelize": "^6.37.1",
+    "sequelize": "^6.37.8",
     "session": "^0.1.0",
     "webpack": "^5.91.0"
   },
